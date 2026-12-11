@@ -34,4 +34,4 @@ class Solution:
             else:
                 ans_list.append("Pop")
 
-                return ans_list
+        return ans_list

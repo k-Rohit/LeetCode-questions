@@ -22,5 +22,5 @@ class Solution:
                 if d == 1 or d == 25:
                     stack.pop()
                     continue
-                stack.append(ch)
-                return "".join(stack)
+            stack.append(ch)
+        return "".join(stack)

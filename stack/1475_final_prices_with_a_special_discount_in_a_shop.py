@@ -17,4 +17,4 @@ class Solution:
                 if prices[j] <= prices[i]:
                     result[i] = prices[i] - prices[j]
                     break
-                return result
+        return result

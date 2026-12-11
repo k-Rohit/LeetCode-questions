@@ -1,2 +1,43 @@
 # LeetCode-questions
-A repository of leetcode questions solved by me
+
+A repository of LeetCode questions solved by me, organized by topic.
+
+## Layout
+
+Each directory is a topic. Files are named `<leetcode-number>_<problem_title>.py`,
+with the problem statement as a module docstring at the top.
+
+```
+<topic>/NNNN_problem_title.py
+```
+
+Topics follow the usual NeetCode-style grouping; new ones get added as they come up:
+`arrays_and_hashing`, `two_pointers`, `sliding_window`, `stack`, `binary_search`,
+`linked_list`, `trees`, `tries`, `heap_priority_queue`, `backtracking`, `graphs`,
+`dynamic_programming`, `greedy`, `intervals`, `bit_manipulation`, `math_geometry`.
+
+## Solutions
+
+### Arrays & Hashing
+
+| # | Problem | File |
+|---|---------|------|
+| 238 | Product of Array Except Self | [0238_product_of_array_except_self.py](arrays_and_hashing/0238_product_of_array_except_self.py) |
+| 448 | Find All Numbers Disappeared in an Array | [0448_find_all_numbers_disappeared_in_an_array.py](arrays_and_hashing/0448_find_all_numbers_disappeared_in_an_array.py) |
+| 645 | Set Mismatch | [0645_set_mismatch.py](arrays_and_hashing/0645_set_mismatch.py) |
+| 1365 | How Many Numbers Are Smaller Than the Current Number | [1365_how_many_numbers_are_smaller_than_the_current_number.py](arrays_and_hashing/1365_how_many_numbers_are_smaller_than_the_current_number.py) |
+
+### Two Pointers
+
+| # | Problem | File |
+|---|---------|------|
+| 125 | Valid Palindrome | [0125_valid_palindrome.py](two_pointers/0125_valid_palindrome.py) |
+
+### Stack
+
+| # | Problem | File |
+|---|---------|------|
+| 150 | Evaluate Reverse Polish Notation | [0150_evaluate_reverse_polish_notation.py](stack/0150_evaluate_reverse_polish_notation.py) |
+| 1441 | Build an Array With Stack Operations | [1441_build_an_array_with_stack_operations.py](stack/1441_build_an_array_with_stack_operations.py) |
+| 1475 | Final Prices With a Special Discount in a Shop | [1475_final_prices_with_a_special_discount_in_a_shop.py](stack/1475_final_prices_with_a_special_discount_in_a_shop.py) |
+| 3561 | Resulting String After Adjacent Removals | [3561_resulting_string_after_adjacent_removals.py](stack/3561_resulting_string_after_adjacent_removals.py) |

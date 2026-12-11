@@ -13,4 +13,4 @@ class Solution:
             if num not in seen:
                 ans.append(num)
 
-                return ans
+        return ans

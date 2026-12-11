@@ -23,21 +23,19 @@ class Solution:
         operators = "+-/*"
         for token in tokens:
             if token in operators:
-                if len(stack) >= 2:
-                    op1 = int(stack.pop())
-                    op2 = int(stack.pop())
-                    print(op1,op2)
-                    if token == "+":
-                        stack.append(op1 + op2)
-                    elif token == "-":
-                        stack.append(op2 - op1)
-                    elif token == "*":
-                        stack.append(op2 * op1)
-                    else:
-                        stack.append(int(op2 / op1))
+                op1 = int(stack.pop())
+                op2 = int(stack.pop())
+                if token == "+":
+                    stack.append(op1 + op2)
+                elif token == "-":
+                    stack.append(op2 - op1)
+                elif token == "*":
+                    stack.append(op2 * op1)
                 else:
-                    stack.append(token)
-                    return int(stack.pop())
+                    stack.append(int(op2 / op1))
+            else:
+                stack.append(token)
+        return int(stack.pop())
 
 
 
