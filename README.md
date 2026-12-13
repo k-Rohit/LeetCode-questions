@@ -12,9 +12,10 @@ with the problem statement as a module docstring at the top.
 ```
 
 Topics follow the usual NeetCode-style grouping; new ones get added as they come up:
-`arrays_and_hashing`, `two_pointers`, `sliding_window`, `stack`, `binary_search`,
-`linked_list`, `trees`, `tries`, `heap_priority_queue`, `backtracking`, `graphs`,
-`dynamic_programming`, `greedy`, `intervals`, `bit_manipulation`, `math_geometry`.
+`arrays_and_hashing`, `strings`, `two_pointers`, `sliding_window`, `stack`,
+`binary_search`, `linked_list`, `trees`, `tries`, `heap_priority_queue`,
+`backtracking`, `graphs`, `dynamic_programming`, `greedy`, `intervals`,
+`bit_manipulation`, `math_geometry`.
 
 ## Solutions
 
@@ -26,6 +27,12 @@ Topics follow the usual NeetCode-style grouping; new ones get added as they come
 | 448 | Find All Numbers Disappeared in an Array | [0448_find_all_numbers_disappeared_in_an_array.py](arrays_and_hashing/0448_find_all_numbers_disappeared_in_an_array.py) |
 | 645 | Set Mismatch | [0645_set_mismatch.py](arrays_and_hashing/0645_set_mismatch.py) |
 | 1365 | How Many Numbers Are Smaller Than the Current Number | [1365_how_many_numbers_are_smaller_than_the_current_number.py](arrays_and_hashing/1365_how_many_numbers_are_smaller_than_the_current_number.py) |
+
+### Strings
+
+| # | Problem | File |
+|---|---------|------|
+| 1844 | Replace All Digits with Characters | [1844_replace_all_digits_with_characters.py](strings/1844_replace_all_digits_with_characters.py) |
 
 ### Two Pointers
 
