@@ -42,6 +42,12 @@ Topics follow the usual NeetCode-style grouping; new ones get added as they come
 | 16 | 3Sum Closest | [0016_3sum_closest.py](two_pointers/0016_3sum_closest.py) |
 | 125 | Valid Palindrome | [0125_valid_palindrome.py](two_pointers/0125_valid_palindrome.py) |
 
+### Sliding Window
+
+| # | Problem | File |
+|---|---------|------|
+| 3 | Longest Substring Without Repeating Characters | [0003_longest_substring_without_repeating_characters.py](sliding_window/0003_longest_substring_without_repeating_characters.py) |
+
 ### Stack
 
 | # | Problem | File |
