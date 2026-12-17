@@ -47,6 +47,7 @@ Topics follow the usual NeetCode-style grouping; new ones get added as they come
 | # | Problem | File |
 |---|---------|------|
 | 3 | Longest Substring Without Repeating Characters | [0003_longest_substring_without_repeating_characters.py](sliding_window/0003_longest_substring_without_repeating_characters.py) |
+| 424 | Longest Repeating Character Replacement | [0424_longest_repeating_character_replacement.py](sliding_window/0424_longest_repeating_character_replacement.py) |
 
 ### Stack
 
