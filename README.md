@@ -12,8 +12,8 @@ with the problem statement as a module docstring at the top.
 ```
 
 Topics follow the usual NeetCode-style grouping; new ones get added as they come up:
-`arrays_and_hashing`, `strings`, `two_pointers`, `sliding_window`, `stack`,
-`binary_search`, `linked_list`, `trees`, `tries`, `heap_priority_queue`,
+`arrays_and_hashing`, `strings`, `two_pointers`, `sliding_window`, `prefix_sum`,
+`stack`, `binary_search`, `linked_list`, `trees`, `tries`, `heap_priority_queue`,
 `backtracking`, `graphs`, `dynamic_programming`, `greedy`, `intervals`,
 `bit_manipulation`, `math_geometry`.
 
@@ -50,6 +50,13 @@ Topics follow the usual NeetCode-style grouping; new ones get added as they come
 | 209 | Minimum Size Subarray Sum | [0209_minimum_size_subarray_sum.py](sliding_window/0209_minimum_size_subarray_sum.py) |
 | 424 | Longest Repeating Character Replacement | [0424_longest_repeating_character_replacement.py](sliding_window/0424_longest_repeating_character_replacement.py) |
 | 567 | Permutation in String | [0567_permutation_in_string.py](sliding_window/0567_permutation_in_string.py) |
+
+### Prefix Sum
+
+| # | Problem | File |
+|---|---------|------|
+| 523 | Continuous Subarray Sum | [0523_continuous_subarray_sum.py](prefix_sum/0523_continuous_subarray_sum.py) |
+| 560 | Subarray Sum Equals K | [0560_subarray_sum_equals_k.py](prefix_sum/0560_subarray_sum_equals_k.py) |
 
 ### Stack
 
