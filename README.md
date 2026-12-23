@@ -50,6 +50,8 @@ Topics follow the usual NeetCode-style grouping; new ones get added as they come
 | 209 | Minimum Size Subarray Sum | [0209_minimum_size_subarray_sum.py](sliding_window/0209_minimum_size_subarray_sum.py) |
 | 424 | Longest Repeating Character Replacement | [0424_longest_repeating_character_replacement.py](sliding_window/0424_longest_repeating_character_replacement.py) |
 | 567 | Permutation in String | [0567_permutation_in_string.py](sliding_window/0567_permutation_in_string.py) |
+| 643 | Maximum Average Subarray I | [0643_maximum_average_subarray_i.py](sliding_window/0643_maximum_average_subarray_i.py) |
+| 904 | Fruit Into Baskets | [0904_fruit_into_baskets.py](sliding_window/0904_fruit_into_baskets.py) |
 
 ### Prefix Sum
 
@@ -57,6 +59,7 @@ Topics follow the usual NeetCode-style grouping; new ones get added as they come
 |---|---------|------|
 | 523 | Continuous Subarray Sum | [0523_continuous_subarray_sum.py](prefix_sum/0523_continuous_subarray_sum.py) |
 | 560 | Subarray Sum Equals K | [0560_subarray_sum_equals_k.py](prefix_sum/0560_subarray_sum_equals_k.py) |
+| 724 | Find Pivot Index | [0724_find_pivot_index.py](prefix_sum/0724_find_pivot_index.py) |
 
 ### Stack
 
