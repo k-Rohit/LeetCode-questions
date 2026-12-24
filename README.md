@@ -52,6 +52,7 @@ Topics follow the usual NeetCode-style grouping; new ones get added as they come
 | 567 | Permutation in String | [0567_permutation_in_string.py](sliding_window/0567_permutation_in_string.py) |
 | 643 | Maximum Average Subarray I | [0643_maximum_average_subarray_i.py](sliding_window/0643_maximum_average_subarray_i.py) |
 | 904 | Fruit Into Baskets | [0904_fruit_into_baskets.py](sliding_window/0904_fruit_into_baskets.py) |
+| 1004 | Max Consecutive Ones III | [1004_max_consecutive_ones_iii.py](sliding_window/1004_max_consecutive_ones_iii.py) |
 
 ### Prefix Sum
 
